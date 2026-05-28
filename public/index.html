@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechStore</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>TechStore</h1>
+<p style="text-align:center; color:#7c3aed; margin-top:-30px; margin-bottom:40px; letter-spacing:2px; font-size:13px;">INVENTARIO DE ELECTRÓNICA</p>
+
+  <div class="formulario">
+    <h2 id="titulo-form">Agregar Producto</h2>
+    <input type="text" id="nombre" placeholder="Nombre del producto">
+    <input type="number" id="precio" placeholder="Precio">
+    <input type="number" id="stock" placeholder="Stock">
+    <input type="text" id="categoria" placeholder="Categoría">
+    <button id="btn-guardar" onclick="guardarProducto()">Agregar</button>
+    <button id="btn-cancelar" onclick="cancelarEdicion()" style="display:none; background:#999;">Cancelar</button>
+  </div>
+
+  <div class="buscador">
+    <input type="text" id="buscador" placeholder="Buscar por nombre o categoría...">
+  </div>
+
+  <h2>Productos</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Nombre</th>
+        <th>Precio</th>
+        <th>Stock</th>
+        <th>Categoría</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody id="tabla-productos"></tbody>
+  </table>
+
+  <script src="app.js"></script>
+</body>
+</html>
